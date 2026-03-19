@@ -11,7 +11,6 @@ public class GreenState implements TrafficLightState {
 
     @Override
     public void handle(TrafficLight context) {
-
         context.changeState(new YellowState());
     }
 

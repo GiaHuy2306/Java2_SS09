@@ -7,6 +7,7 @@ import com.traffic.simulator.pattern.state.TrafficLightState;
 import com.traffic.simulator.util.LogUtil;
 
 import java.util.List;
+
 import java.util.concurrent.CopyOnWriteArrayList;
 
 public class TrafficLight implements TrafficSubject, Runnable {
